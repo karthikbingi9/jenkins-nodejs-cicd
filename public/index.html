@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jenkins Node.js Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/script.js"></script>
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">DEVOPS PRACTICE / 01</p>
+      <h1>Jenkins CI/CD Lab</h1><p>Build, test, deploy and verify a Node.js application.</p>
+    </header>
+    <section>
+      <div class="heading"><h2>Application status</h2><button id="refresh">Refresh</button></div>
+      <p id="status" role="status">Checking...</p>
+      <dl><div><dt>Version</dt><dd id="version">—</dd></div>
+      <div><dt>Uptime</dt><dd id="uptime">—</dd></div>
+      <div><dt>Server time (UTC)</dt><dd id="time">—</dd></div></dl>
+      <p id="message"></p>
+    </section>
+    <section><h2>Test the REST API</h2>
+      <form id="calculator">
+        <label>First number<input id="a" type="number" step="any" value="12" required></label>
+        <label>Operation<select id="operation"><option value="add">Add</option><option value="subtract">Subtract</option><option value="multiply">Multiply</option><option value="divide">Divide</option></select></label>
+        <label>Second number<input id="b" type="number" step="any" value="4" required></label>
+        <button type="submit">Calculate</button>
+      </form><output id="result" aria-live="polite">Result will appear here.</output>
+    </section>
+    <footer>Express · Jest · Jenkins · Ubuntu</footer>
+  </main>
+</body></html>

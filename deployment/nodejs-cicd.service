@@ -1,0 +1,23 @@
+[Unit]
+Description=Jenkins Node.js CI/CD Lab
+After=network.target
+
+[Service]
+Type=simple
+User=jenkins-nodeapp
+Group=jenkins-nodeapp
+WorkingDirectory=/opt/jenkins-nodejs-cicd/current
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=3000
+EnvironmentFile=/opt/jenkins-nodejs-cicd/current/release.env
+ExecStart=/usr/bin/node server.js
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,26 @@
+{
+  "name": "jenkins-nodejs-cicd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beginner-friendly Jenkins CI/CD lab",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --runInBand",
+    "build": "bash scripts/build.sh"
+  },
+  "dependencies": {
+    "express": "5.2.1"
+  },
+  "devDependencies": {
+    "jest": "30.4.2",
+    "supertest": "7.2.2"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
