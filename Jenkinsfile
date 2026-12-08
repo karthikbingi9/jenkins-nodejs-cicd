@@ -10,7 +10,7 @@ pipeline {
     triggers { githubPush() }
     environment {
         CI = 'true'
-        HEALTH_URL = 'http://127.0.0.1:3000/health'
+        HEALTH_URL = 'http://54.196.227.126:3000/health'
     }
     stages {
         stage('Checkout') {
